@@ -4,7 +4,7 @@ from flask import request, jsonify, g
 
 ROLE_PERMISSIONS = {
     
-    "principle" : [
+     "principle" : [
         "create_admin", 
         "delete_admin",
         "update_admin"
