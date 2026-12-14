@@ -1,7 +1,7 @@
 /* Edit DEFAULT_API_BASE if your Flask server runs somewhere else.
    Users can also change it on the sign-in screen (stored in localStorage). */
 window.CONFIG = {
-  DEFAULT_API_BASE: "http://127.0.0.1:5000",
+  DEFAULT_API_BASE: "",
 
   // Role -> login endpoint (matches your Flask routes)
   LOGIN_ENDPOINTS: {
